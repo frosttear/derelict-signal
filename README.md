@@ -13,3 +13,10 @@ WASD 移动，鼠标瞄准，左键射击，结束后按 R 重开。
   `http://127.0.0.1:3000/`。在本机也可以运行 `make serve`。
 - `make linux` 导出到 `build/linux/`。将整个目录复制到有图形桌面的 x86_64 Linux，
   然后运行 `./derelict-signal.x86_64`。
+
+## GitHub Pages
+
+推送到 `main` 后，GitHub Actions 会运行无界面启动检查，导出单线程 Web 版并发布。
+仓库的 **Settings → Pages → Source** 设为 **GitHub Actions**。
+
+[打开浏览器试玩](https://frosttear.github.io/derelict-signal/)
